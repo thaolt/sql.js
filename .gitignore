@@ -1,2 +1,16 @@
 node_modules/
 *~
+
+# Intermediary files:
+cache/
+out/
+.emsdk-cache/
+sqlite-src/
+tmp/
+c/
+emsdk/
+sqljs.zip
+
+# Generated API documentation:
+documentation/
+!/documentation/
